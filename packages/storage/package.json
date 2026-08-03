@@ -81,7 +81,7 @@
     }
   },
   "devDependencies": {
-    "@aws-sdk/client-s3": "^3.1085.0",
+    "@aws-sdk/client-s3": "^3.1100.0",
     "@playgenx/types": "workspace:*",
     "@types/node": "^22.0.0"
   }
