@@ -65,8 +65,8 @@
   },
   "devDependencies": {
     "@opentelemetry/api": "^1.9.1",
-    "tsdown": "^0.22.4",
+    "tsdown": "^0.22.14",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.11"
   }
 }
